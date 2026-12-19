@@ -1,0 +1,173 @@
+
+C:\Users\ashok>ipconfig
+
+Windows IP Configuration
+
+
+Wireless LAN adapter Local Area Connection* 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Local Area Connection* 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Link-local IPv6 Address . . . . . : fe80::34b1:4d59:b046:2816%4
+   IPv4 Address. . . . . . . . . . . : 10.10.6.223
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Default Gateway . . . . . . . . . : 10.10.0.1
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+
+C:\Users\ashok>ipconfig /all
+
+Windows IP Configuration
+
+   Host Name . . . . . . . . . . . . : gangothrireddie
+   Primary Dns Suffix  . . . . . . . :
+   Node Type . . . . . . . . . . . . : Mixed
+   IP Routing Enabled. . . . . . . . : No
+   WINS Proxy Enabled. . . . . . . . : No
+
+Wireless LAN adapter Local Area Connection* 3:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #3
+   Physical Address. . . . . . . . . : 7A-46-5C-AA-F4-93
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Local Area Connection* 4:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Microsoft Wi-Fi Direct Virtual Adapter #4
+   Physical Address. . . . . . . . . : 7E-46-5C-AA-F4-93
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+Wireless LAN adapter Wi-Fi:
+
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Realtek RTL8852BE WiFi 6 802.11ax PCIe Adapter
+   Physical Address. . . . . . . . . : 78-46-5C-AA-F4-93
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+   Link-local IPv6 Address . . . . . : fe80::34b1:4d59:b046:2816%4(Preferred)
+   IPv4 Address. . . . . . . . . . . : 10.10.6.223(Preferred)
+   Subnet Mask . . . . . . . . . . . : 255.255.240.0
+   Lease Obtained. . . . . . . . . . : 19 December 2026 18:49:50
+   Lease Expires . . . . . . . . . . : 20 December 2026 01:12:22
+   Default Gateway . . . . . . . . . : 10.10.0.1
+   DHCP Server . . . . . . . . . . . : 10.10.0.1
+   DHCPv6 IAID . . . . . . . . . . . : 91768412
+   DHCPv6 Client DUID. . . . . . . . : 00-01-00-01-30-82-B3-F4-78-46-5C-AA-F4-93
+   DNS Servers . . . . . . . . . . . : 119.235.48.3
+                                       119.235.48.2
+                                       8.8.8.8
+   NetBIOS over Tcpip. . . . . . . . : Enabled
+
+Ethernet adapter Bluetooth Network Connection:
+
+   Media State . . . . . . . . . . . : Media disconnected
+   Connection-specific DNS Suffix  . :
+   Description . . . . . . . . . . . : Bluetooth Device (Personal Area Network)
+   Physical Address. . . . . . . . . : 78-46-5C-AA-F4-94
+   DHCP Enabled. . . . . . . . . . . : Yes
+   Autoconfiguration Enabled . . . . : Yes
+
+C:\Users\ashok>ping 127.0.0.1
+
+Pinging 127.0.0.1 with 32 bytes of data:
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+Reply from 127.0.0.1: bytes=32 time<1ms TTL=128
+
+Ping statistics for 127.0.0.1:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 0ms, Maximum = 0ms, Average = 0ms
+
+C:\Users\ashok>ping 192.168.1.1
+
+Pinging 192.168.1.1 with 32 bytes of data:
+Request timed out.
+Request timed out.
+Request timed out.
+Request timed out.
+
+Ping statistics for 192.168.1.1:
+    Packets: Sent = 4, Received = 0, Lost = 4 (100% loss),
+
+C:\Users\ashok>ping 8.8.8.8
+
+Pinging 8.8.8.8 with 32 bytes of data:
+Reply from 8.8.8.8: bytes=32 time=18ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=16ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=27ms TTL=116
+Reply from 8.8.8.8: bytes=32 time=34ms TTL=116
+
+Ping statistics for 8.8.8.8:
+    Packets: Sent = 4, Received = 4, Lost = 0 (0% loss),
+Approximate round trip times in milli-seconds:
+    Minimum = 16ms, Maximum = 34ms, Average = 23ms
+
+C:\Users\ashok>nslookup google.com
+DNS request timed out.
+    timeout was 2 seconds.
+Server:  UnKnown
+Address:  119.235.48.3
+
+Non-authoritative answer:
+Name:    google.com
+Addresses:  2404:6800:4000:1015::8a
+          2404:6800:4000:1015::65
+          2404:6800:4000:1015::64
+          2404:6800:4000:1015::71
+          142.251.126.101
+          142.251.126.138
+          142.251.126.139
+          142.251.126.100
+          142.251.126.102
+          142.251.126.113
+
+
+C:\Users\ashok>tracert google.com
+
+Tracing route to google.com [142.251.126.100]
+over a maximum of 30 hops:
+
+  1   243 ms    18 ms    76 ms  10.10.0.1
+  2   868 ms    11 ms   152 ms  53.235.119.static-hyd.dvpl [119.235.53.129]
+  3   227 ms    14 ms    22 ms  static-1.151.194.14-tataidc.co.in [14.194.151.1]
+  4    61 ms    38 ms    73 ms  10.129.226.218
+  5     *        *        *     Request timed out.
+  6     *        *        *     Request timed out.
+  7   645 ms    29 ms    54 ms  72.14.210.20
+  8   245 ms   402 ms  1738 ms  cn-in-f100.1e100.net [142.251.126.100]
+
+Trace complete.
+
+C:\Users\ashok>getmac
+
+Physical Address    Transport Name
+=================== ==========================================================
+78-46-5C-AA-F4-93   \Device\Tcpip_{2D439102-571B-42C2-9269-0487DB9250B0}
+78-46-5C-AA-F4-94   Media disconnected
+
+
+
+
+
+
+
